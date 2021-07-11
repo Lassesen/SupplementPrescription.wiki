@@ -18,13 +18,13 @@ This project requires people-power, citizen power. The following are needed:
 
 Lists of terms of what people will use for searching:
 Conditions in scope: with ICD-10 code and alternative names, examples
-K58.0 – Irritable bowel syndrome with diarrhea
-K58.1 – Irritable bowel syndrome with constipation
-K58.2 – Mixed irritable bowel syndrome
-K58.8 – Other irritable bowel syndrome
-K58.9 – Irritable bowel syndrome without diarrhea
+* K58.0 – Irritable bowel syndrome with diarrhea
+* K58.1 – Irritable bowel syndrome with constipation
+* K58.2 – Mixed irritable bowel syndrome
+* K58.8 – Other irritable bowel syndrome
+* K58.9 – Irritable bowel syndrome without diarrhea
 Note that some studies may be for irritable bowel syndrome without qualifications. Hence we may need to add some synthetic ones, i.e. K68 without decimals. Similarly, items without ICD codes at present, for example Long Covid may fall under G93.3 Postviral fatigue syndrome and should likely be a synthetic code like G93.3.1 or possibility under chronic fatigue syndrome NOS (R53.82)
-Symptoms: This is not formalize by any agency.
+# Symptoms: This is not formalize by any agency.
 Some, like constipation and diarrhea can be extracted from the ICD-10 titles
 Items like “Long Covid” may fall under G93.3 Postviral fatigue syndrome and should likely be a synthetic code like G93.3.1
 Supplements And Drugs – another area with no official source
