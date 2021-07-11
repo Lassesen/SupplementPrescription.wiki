@@ -10,10 +10,10 @@ A user selects hypertension/high blood pressure and sees a list of studies on di
 ## What it is not
 It is not intended to be a review — it lists what is reported from a reputable source without judgment.
 
-##Contraindications when dealing with multiple items
+## Contraindications when dealing with multiple items
 With this information in a database, we can ask for information on a combination of conditions. For example, a person with high CRP, salicylate sensitive, and brain fog would see a list and also that some substances will adversely impact some conditions.
 
-##The Journey to Get there
+## The Journey to Get there
 This project requires people-power, citizen power. The following are needed:
 
 Lists of terms of what people will use for searching:
@@ -30,15 +30,15 @@ Items like “Long Covid” may fall under G93.3 Postviral fatigue syndrome and 
 Supplements And Drugs – another area with no official source
 For each of the above, we need an owner that controls the list. Example — one person may refer to a herb by it’s common American name, another by UK name, another by Latin Name and still another name in Chinese. We do not want to have 4 entries for the same thing.
 
-#Studies and Consequences
-##Restricted Source Sites
+# Studies and Consequences
+## Restricted Source Sites
 Data sources will be restricted to:
 * .gov sites, for example:
-** https://pubmed.ncbi.nlm.nih.gov/
-** https://clinicaltrials.gov/
+*   https://pubmed.ncbi.nlm.nih.gov/
+*   https://clinicaltrials.gov/
 * doi.org links (which are usually redirects to publishers sites)
-** https://doi.org/10.1080/21641846.2020.1778227
-#Coding of impact
+*   https://doi.org/10.1080/21641846.2020.1778227
+# Coding of impact
 Coding will use the following single characters
 
 Symbol	Meaning
@@ -46,14 +46,13 @@ Symbol	Meaning
 0	No Change
 –	Decreases Measurement / Worsen Condition
 ?	No report on trial (implies No Change)
-#Further Links
-Source and Data: https://github.com/Lassesen/SupplementPrescription
-
-Email to express interest: Supplements@microbiomeprescription.com
+# Further Links
+* Source and Data: https://github.com/Lassesen/SupplementPrescription
+* Email to express interest: Supplements@microbiomeprescription.com
 
 More coming over next month
 
-#Bottom Line
+# Bottom Line
 This is not a one person project. My involvement will likely be restricted to the database implementation and a REST API that participant may use. I expect some people will develop UI for non-programmers that wish to be reviewers.
 
 I hope many people will come in and encode data for their special interest (in terms of diagnosis or symptoms.
